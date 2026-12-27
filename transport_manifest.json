@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "repository": "kimphuctran/craft-policy-assurance",
+  "branch": "master",
+  "source_manifest_filename": "PUBLIC_MANIFEST.json",
+  "source_manifest_sha256": "9edb08f20995c8144dba51a771c1984001a3f7cb6d20d254994173579fce4f08",
+  "file_count": 2724,
+  "file_count_includes_source_manifest": true,
+  "manifest_entry_count": 2723,
+  "uncompressed_bytes": 97596740,
+  "part_uncompressed_budget_bytes": 18874368,
+  "parts": [
+    {
+      "filename": "craft-public-part-01.zip",
+      "bytes": 10353894,
+      "sha256": "966473a4ee0de109ff19db6f2f2208489cdaa4d3105c63f60541debb4dbdf6e3",
+      "uncompressed_bytes": 18825688,
+      "file_count": 134
+    },
+    {
+      "filename": "craft-public-part-02.zip",
+      "bytes": 12928580,
+      "sha256": "e8f279a91e200fb3e43b636bd5bbb5c30066a1d2e49d7cac9f1704fc9e117950",
+      "uncompressed_bytes": 18864746,
+      "file_count": 1391
+    },
+    {
+      "filename": "craft-public-part-03.zip",
+      "bytes": 8353837,
+      "sha256": "8356c48f61349744d2959b3008a7f1e424b252c58a4724e13cbaff182baa8500",
+      "uncompressed_bytes": 18800163,
+      "file_count": 457
+    },
+    {
+      "filename": "craft-public-part-04.zip",
+      "bytes": 6868105,
+      "sha256": "a85b609a5161bf9e42a7a32fcabd52eb37dc33690df952ae7612f82f38afc73c",
+      "uncompressed_bytes": 18844321,
+      "file_count": 316
+    },
+    {
+      "filename": "craft-public-part-05.zip",
+      "bytes": 3388254,
+      "sha256": "a7ba8eb8405879dbafb93201c0cfa3d07e7969df653b9af4d129a713893f208a",
+      "uncompressed_bytes": 18855105,
+      "file_count": 295
+    },
+    {
+      "filename": "craft-public-part-06.zip",
+      "bytes": 574945,
+      "sha256": "1fb27c48c6828a4669b12876ef6dbea2642b2189f087b03914aeb34ffd0b92af",
+      "uncompressed_bytes": 3406717,
+      "file_count": 131
+    }
+  ]
+}
