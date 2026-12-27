@@ -1,0 +1,45 @@
+{
+  "status": "Solved",
+  "reference_valid": true,
+  "lower": 0.019033532642335628,
+  "upper": 0.019033540300017776,
+  "policy": [
+    0.8630814715077298,
+    0.13691852849227015
+  ],
+  "optimizer_value": 0.019033540166554303,
+  "reference_validation": {
+    "valid": true,
+    "mixing": 4.349208049291167e-07,
+    "minimum_slack": 4.1027700056761596e-09,
+    "equality_residual": 2.220446049250313e-16,
+    "margin": 1.0535271681433526e-09
+  },
+  "reference_moment": [
+    -0.04287121982941759,
+    0.014509499205893466,
+    0.06471107696347947
+  ],
+  "reference_minimizer": [
+    0.8630811304352917,
+    0.1369188695647084
+  ],
+  "reference_qp_gap": 1.0253284332684132e-11,
+  "arithmetic_allowance": 1.763493628465525e-09,
+  "seconds": 0.1460206379997544,
+  "witness_path": "results/extensions/ambiguity/witnesses/iranian_churn_27105_1231054_1.npz",
+  "witness_sha256": "79d461055e564da20367c8e353b72837d7eab0f40071d9b68aab29202cef961c",
+  "dataset": "iranian_churn",
+  "seed": 27105,
+  "source": 1,
+  "source_name": "service_issues",
+  "fraction": 0.2,
+  "mask_seed": 1231054,
+  "n": 939,
+  "n_verified": 212,
+  "primary_L_lower": -0.0080609334111946,
+  "primary_L_upper": -0.006608873298255,
+  "primary_replacement_upper": 0.0190335403000177,
+  "no_uniform_replacement": true,
+  "primary_source_was_unresolved": true
+}

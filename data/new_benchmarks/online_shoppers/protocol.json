@@ -1,0 +1,130 @@
+{
+  "protocol_date": "2026-12-27",
+  "dataset": "online_shoppers",
+  "design": "Fixed retrospective preparation protocol; not public preregistration.",
+  "sources": [
+    {
+      "name": "product_browsing",
+      "numeric": [
+        "ProductRelated",
+        "ProductRelated_Duration"
+      ],
+      "categorical": []
+    },
+    {
+      "name": "support_navigation",
+      "numeric": [
+        "Administrative",
+        "Administrative_Duration",
+        "Informational",
+        "Informational_Duration"
+      ],
+      "categorical": []
+    },
+    {
+      "name": "page_exit_metrics",
+      "numeric": [
+        "BounceRates",
+        "ExitRates"
+      ],
+      "categorical": []
+    },
+    {
+      "name": "session_context",
+      "numeric": [
+        "SpecialDay"
+      ],
+      "categorical": [
+        "Month",
+        "OperatingSystems",
+        "Browser",
+        "Region",
+        "TrafficType",
+        "VisitorType",
+        "Weekend"
+      ]
+    }
+  ],
+  "excluded_columns": {
+    "PageValues": "Transaction-derived page valuation; excluded to avoid outcome-derived information with unverifiable construction timing.",
+    "Revenue": "Outcome, never an input."
+  },
+  "model": "sklearn.ensemble.HistGradientBoostingClassifier",
+  "model_settings": {
+    "learning_rate": 0.05,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "max_bins": 255,
+    "early_stopping": false,
+    "class_weight": null
+  },
+  "preprocessing": "Train-only median imputation for numeric columns; train-only ordinal category encoding; unseen categories map to missing.",
+  "seeds": [
+    27101,
+    27102,
+    27103,
+    27104,
+    27105
+  ],
+  "split_fractions": {
+    "train": 0.5,
+    "validation": 0.2,
+    "evaluation": 0.3
+  },
+  "split_method": "StratifiedGroupKFold with 10 shuffled folds; folds 0-4 train, 5-6 validation, 7-9 evaluation. Groups are identical retained predictor profiles, created without outcomes. Fractions are approximate.",
+  "split_seed_rule": "StratifiedGroupKFold shuffle seed=s; model seed=s*10+source_index.",
+  "role_encoding": {
+    "train": 0,
+    "validation": 1,
+    "evaluation": 2
+  },
+  "fusion": "Validation-only simplex Brier minimization, then 0.8*optimum + 0.2*uniform; no refit.",
+  "setting": "Retrospective purchase-outcome prediction from four disjoint views of a website-session archive.",
+  "limitations": [
+    "These views are authored partitions of one table, not independently acquired information sources.",
+    "UCI describes one session per user over one year; released rows have no user identifier with which to verify that claim independently.",
+    "No within-session event times or full dates are supplied. Counts and durations may summarize completed sessions. No real-time pre-purchase prediction claim is made.",
+    "The historical construction windows of BounceRates and ExitRates cannot be independently established from this file.",
+    "Month is a categorical predictor, not evidence that the file can reconstruct chronological deployment.",
+    "Repeated retained predictor profiles stay in one partition. Equal profiles cannot be resolved into people without identifiers, so no rows are deleted."
+  ],
+  "replication_unit": "Five repeated partitions of one public archive, not five independent populations.",
+  "duplicate_policy": "Retain all records; identical retained predictor profiles, including discordant-label records, share one split role. No person-ID deduplication is claimed.",
+  "predictor_profile_groups": {
+    "number_of_groups": 12205,
+    "groups_with_multiple_rows": 76,
+    "rows_in_groups_with_multiple_rows": 201,
+    "maximum_group_size": 14,
+    "groups_with_discordant_labels": 0,
+    "grouping_fields": [
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "Administrative",
+      "Administrative_Duration",
+      "Informational",
+      "Informational_Duration",
+      "BounceRates",
+      "ExitRates",
+      "SpecialDay",
+      "Month",
+      "OperatingSystems",
+      "Browser",
+      "Region",
+      "TrafficType",
+      "VisitorType",
+      "Weekend"
+    ],
+    "grouping_uses_outcome": false
+  },
+  "program_sha256": "510cc7224f44fc8e42194f8648ff371eec348d41edf020539eb2f0356a71f883",
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}

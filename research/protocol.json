@@ -1,0 +1,52 @@
+{
+  "study": "Source-contribution statements under continuous removal policies",
+  "protocol_date": "2026-12-27",
+  "registration": "Local analysis specification; not an external preregistration",
+  "primary_policy_family": "Redistribute only the removed source weight over the complete survivor simplex; retain all other source weights",
+  "restricted_policy_breadths": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "restricted_policy_center": "proportional redistribution",
+  "loss": "one-half Brier loss",
+  "target": "uniform mean over each declared evaluation cohort",
+  "reference_event_alpha": 0.05,
+  "moment_box": "endpoint_mgf, including slope moments and incumbent loss",
+  "audit_design": "Independent Bernoulli verification; probabilities proportional to0.5 plus source-disagreement percentile, scaled to expected fraction with upper cap0.98",
+  "recorded_data": {
+    "datasets": ["online_shoppers", "iranian_churn"],
+    "partition_seeds": [27101, 27102, 27103, 27104, 27105],
+    "split": "Predictor-profile groups confined to one role; five train, two validation and three evaluation folds of a ten-fold stratified group partition",
+    "mixture": "Validation-only half-Brier simplex minimizer mixed with20percent uniform weights",
+    "audit_expected_fractions": [0.2, 0.5, 0.8, 0.95],
+    "masks_per_partial_fraction": 5,
+    "mask_seed_offset": 840000,
+    "census": "One semantic analysis per dataset, partition and removed source; not repeated as independent masks"
+  },
+  "simulation": {
+    "regimes": ["complementary", "redundant", "biased"],
+    "cohort_size": 160,
+    "sources": 4,
+    "classes": 2,
+    "incumbent_weights": [0.4, 0.3, 0.2, 0.1],
+    "audit_expected_fractions": [0.25, 0.75],
+    "independent_cohorts_per_cell": 50,
+    "seed_offset": 920000
+  },
+  "numerics": {
+    "sign_tolerance": 1e-8,
+    "necessity_max_splits_recorded": 16,
+    "necessity_max_splits_simulation": 8,
+    "necessity_gap_tolerance": 1e-6,
+    "stop_on_certified_sign": true,
+    "upper_certificate": "Independent support-dual evaluation at an executable projected policy",
+    "lower_certificate": "Curvature-preserving simplex surrogate with tangent-plane lower bound and inherited refinement bounds",
+    "solver_objectives_are_certificates": false
+  },
+  "reporting": {
+    "scope": "Analytical and retrospective computational design evaluation",
+    "independent_units_simulation": "Regenerated cohort",
+    "recorded_uncertainty": "Audit-randomization variability conditional on recorded data and frozen models; partitions overlap and are not independent populations",
+    "retention_statement": "Positive lower contrast over every permitted policy and every admissible reference moment",
+    "replacement_statement": "One reported redistribution has a negative independently evaluated upper contrast",
+    "unresolved": "No certificate of either statement; does not establish zero value or absence of a possible replacement",
+    "full_outcomes": "Held out from partial-audit construction; used only after certification to evaluate errors and policy sensitivity"
+  }
+}

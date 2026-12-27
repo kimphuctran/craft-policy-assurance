@@ -1,0 +1,10 @@
+# Complete direct dependencies used by the categorical study.
+# Python 3.12.16; see environment.json for the observed execution environment.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+clarabel==0.11.1
+matplotlib==3.10.8

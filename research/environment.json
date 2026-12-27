@@ -1,0 +1,28 @@
+{
+  "python": "3.12.16",
+  "python_implementation": "CPython",
+  "operating_system": "Linux",
+  "machine": "x86_64",
+  "direct_dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "clarabel": "0.11.1",
+    "matplotlib": "3.10.8"
+  },
+  "solver_interfaces": {
+    "linear_programming": "scipy.optimize.linprog(method=highs)",
+    "replacement_program": "Clarabel direct Python API",
+    "census_quadratic": "SciPy SLSQP with independent tangent lower bound"
+  },
+  "reported_scope": "Prepared models, primary categorical audits, verification, reporting, scaling and offline explorer build. Dependency presence is checked; this is not a new clean-environment installation test.",
+  "virtual_environment_not_distributed": true,
+  "environment_notes": [
+    "The execution environment inherited system site packages; a portable package requires a freshly created environment and the complete direct-dependency requirements.",
+    "CVXPY is not required by the categorical experimental path. The unused soft-reference SOCP branch is outside the reproduced study.",
+    "Operating-system, compiler and BLAS differences can affect floating-point results, solver status near tolerances, and timing."
+  ]
+}

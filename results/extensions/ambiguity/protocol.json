@@ -1,0 +1,12 @@
+{
+  "status": "additional computational diagnostic specified after the primary evaluation",
+  "date": "2026-12-27",
+  "selection": "all primary unresolved source cases, without filtering on hidden outcomes",
+  "expected_cases": 415,
+  "threshold": 0.0,
+  "reference_feasibility_margin": 1e-09,
+  "method": "feasible epigraph-dual reference repaired in K; convex policy tangent lower bound",
+  "interpretation": "positive lower bound rules out robust replacement within K; it is not necessity",
+  "primary_csv_sha256": "aa02d8890645326b7738e8dc3247cc2ea90fc9e1a4bc1f99a71c9582eb6c0256",
+  "core_sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc"
+}

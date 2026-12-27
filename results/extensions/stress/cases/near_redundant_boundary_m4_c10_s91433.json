@@ -1,0 +1,163 @@
+{
+  "row": {
+    "index": 8,
+    "n": 160,
+    "m": 4,
+    "c": 10,
+    "regime": "near_redundant_boundary",
+    "seed": 91433,
+    "case_id": "near_redundant_boundary_m4_c10_s91433",
+    "n_verified": 78,
+    "n_hidden": 82,
+    "policy_dimension": 2,
+    "source_mass": 0.35,
+    "setup_seconds": 0.002751718999206787,
+    "refinement_seconds": 0.1440905740000744,
+    "lipschitz_comparison_seconds": 6.929399933142122e-05,
+    "replacement_seconds": 0.05924963199868216,
+    "certification_seconds": 0.20712118600022222,
+    "validation_seconds": 0.002501771999959601,
+    "splits": 0,
+    "status": "gap_tolerance",
+    "point_queries": 3,
+    "curvature_lower": -0.01602533533206304,
+    "lipschitz_lower": -0.22696179758993107,
+    "L_upper": -0.01602533500583022,
+    "curvature_gap": 3.2623281853716435e-10,
+    "lipschitz_gap": 0.21093646258410084,
+    "curvature_minus_lipschitz_lower": 0.21093646225786802,
+    "lipschitz_constant": 0.16081448663484024,
+    "local_search_performed": false,
+    "local_best_upper": null,
+    "local_seconds": null,
+    "local_lp_calls": null,
+    "replacement_upper": 0.0006504393054789526,
+    "replacement_solver_status": "Solved",
+    "cached_support_matrix_bytes": 128308,
+    "support_calls": 12,
+    "support_fallback_calls": 0,
+    "baseline_current_rss_bytes": 65449984,
+    "baseline_peak_rss_bytes": 65413120,
+    "refinement_peak_rss_bytes": 69951488,
+    "certification_peak_rss_bytes": 71958528,
+    "certification_peak_above_baseline_bytes": 6508544,
+    "local_phase_peak_rss_bytes": 71958528,
+    "process_peak_rss_bytes": 71958528,
+    "validation_status": "passed_observed_checks",
+    "failure_flags": "",
+    "audit_event_covered": true,
+    "census_minimum": -0.0035303976996153524,
+    "census_minimum_lower": -0.003530397709896845,
+    "census_minimum_gap": 1.028149267112699e-11,
+    "baseline_risk": 0.4372538550439149,
+    "replacement_truth_contrast": -0.00024978904848893535,
+    "maximum_point_truth_excess": 0.0,
+    "necessity_lower_truth_excess": -0.012494937632447686,
+    "replacement_upper_truth_excess": -0.000900228353967888,
+    "observed_truth_checks_passed": true,
+    "conditional_truth_check_passed": true,
+    "history_monotone": true,
+    "brackets_ordered": true,
+    "policies_feasible": true,
+    "worker_seconds": 0.21160769000016444
+  },
+  "refinement": {
+    "splits": 0,
+    "active_cells": 1,
+    "point_queries": 3,
+    "curvature_lower": -0.01602533533206304,
+    "lipschitz_lower": -0.22696179758993107,
+    "upper": -0.01602533500583022,
+    "curvature_gap": 3.2623281853716435e-10,
+    "lipschitz_gap": 0.21093646258410084,
+    "status": "gap_tolerance",
+    "candidate_policy": [
+      0.9999999999999997,
+      0.0,
+      3.642385975385149e-16
+    ],
+    "seconds": 0.1440905740000744,
+    "lipschitz_comparison_seconds": 6.929399933142122e-05,
+    "lipschitz_constant": 0.16081448663484024,
+    "gradient_coordinate_bounds": [
+      0.08569693650727916,
+      0.09307392937866366,
+      0.09927022642718918
+    ],
+    "history": [
+      {
+        "splits": 0,
+        "active_cells": 1,
+        "point_queries": 3,
+        "curvature_lower": -0.01602533533206304,
+        "lipschitz_lower": -0.22696179758993107,
+        "upper": -0.01602533500583022,
+        "curvature_gap": 3.2623281853716435e-10,
+        "lipschitz_gap": 0.21093646258410084
+      }
+    ],
+    "invalid_evidence": false
+  },
+  "replacement": {
+    "policy": [
+      0.383287736215966,
+      0.332234298212964,
+      0.28447796557107
+    ],
+    "lower": -0.0011089492307684932,
+    "upper": 0.0006504393054789526,
+    "certified_nonincrease": false,
+    "optimizer_status": "Solved",
+    "optimizer_objective": 0.0006504374455727025,
+    "optimizer_primal_residual": 4.065007198482849e-10,
+    "seconds": 0.05924963199868216
+  },
+  "local_search": null,
+  "generator": {
+    "removed_prediction_mean_distance_from_survivor_centre": 0.00729798600833539,
+    "predictions_sha256": "d69a111ba25e71368d5043b05e1a49e2a158c927fd19ed3ad335d9117276f13b",
+    "labels_sha256": "be38e3e9b02b10d76383d23b3b355d4c936dfbf52d1d4f18fae6fef1cafbfdb5",
+    "mask_sha256": "7857b7937ca70d0b6de5c82af2959dc230a2f274ff0d5bea59e8a8e261b3dfe2"
+  },
+  "support_statistics": {
+    "support_calls": 12,
+    "fallback_calls": 0,
+    "total_support_seconds": 0.1780197149982996,
+    "build_seconds": 0.0008506419999321224,
+    "sparse_matrix_bytes": 128308,
+    "max_validated_gap": 3.5718316152011376e-10,
+    "validated_brackets": 12,
+    "max_primal_residual": 6.661338147750939e-16
+  },
+  "source_sha256": "0f3e3fe970e230a7e88a86aa304927ebfecb9490149a626af98ca2d3da7f3d42",
+  "core_sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "clarabel": "0.11.1",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ]
+  }
+}

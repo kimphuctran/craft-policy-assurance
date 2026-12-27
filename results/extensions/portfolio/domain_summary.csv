@@ -1,0 +1,4 @@
+dataset,cases,restricted_all_positive,unrestricted_all_positive,restricted_improving,unrestricted_improving,new_improving_removal,nonnegligible_enlargement_improvement,median_enlargement_improvement,max_enlargement_improvement,maximum_unrestricted_qp_gap
+online_shoppers,20,13,13,7,7,0,11,8.5442433277321274e-08,0.00028642605535589998,5.2716238319039377e-10
+iranian_churn,15,10,10,5,5,0,4,0,0.0013161216318581001,1.6953091708238333e-11
+all,35,23,23,12,12,0,15,1.6046192152785466e-17,0.0013161216318581001,5.2716238319039377e-10

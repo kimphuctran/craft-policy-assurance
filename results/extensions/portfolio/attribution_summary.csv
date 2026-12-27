@@ -1,0 +1,4 @@
+dataset,cases,positive_shapley,positive_permutation,improving_removal,positive_shapley_with_improving_removal,positive_permutation_with_improving_removal
+online_shoppers,20,20,20,7,7,7
+iranian_churn,15,15,15,5,5,5
+all,35,35,35,12,12,12

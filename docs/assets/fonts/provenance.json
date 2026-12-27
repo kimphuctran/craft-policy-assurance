@@ -1,0 +1,22 @@
+{
+  "family": "Lato",
+  "license": "SIL Open Font License 1.1",
+  "modified": false,
+  "files": [
+    {
+      "file": "Lato-Regular.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Regular.ttf",
+      "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251"
+    },
+    {
+      "file": "Lato-Bold.ttf",
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Bold.ttf",
+      "sha256": "8a0aace75d33794eece4b28187bfc1df0bbd2888b5d8a56e01788c8d65d16be1"
+    },
+    {
+      "file": "OFL.txt",
+      "source": "https://github.com/google/fonts/blob/main/ofl/lato/OFL.txt",
+      "sha256": "e807d7855313a7702bffda3a3d2001e1570207c9e254fb2104d4fbfe374779fb"
+    }
+  ]
+}

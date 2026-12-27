@@ -1,0 +1,238 @@
+{
+  "dataset": "online_shoppers",
+  "seed": 27102,
+  "prediction_shape": [
+    12330,
+    4,
+    2
+  ],
+  "class_order": [
+    0,
+    1
+  ],
+  "positive_label": "purchase",
+  "role_counts": {
+    "train": 6165,
+    "validation": 2466,
+    "evaluation": 3699
+  },
+  "role_positive_counts": {
+    "train": 954,
+    "validation": 382,
+    "evaluation": 572
+  },
+  "role_positive_proportions": {
+    "train": 0.15474452554744525,
+    "validation": 0.1549067315490673,
+    "evaluation": 0.15463638821303055
+  },
+  "models": [
+    {
+      "source_index": 0,
+      "name": "product_browsing",
+      "file": "model_0_product_browsing.joblib",
+      "model_seed": 271020,
+      "numeric": [
+        "ProductRelated",
+        "ProductRelated_Duration"
+      ],
+      "categorical": [],
+      "numeric_imputation_medians": [
+        18.0,
+        593.2916667
+      ],
+      "training_categories": [],
+      "iterations": 100,
+      "training_count": 6165,
+      "trained_on": "role=0 only"
+    },
+    {
+      "source_index": 1,
+      "name": "support_navigation",
+      "file": "model_1_support_navigation.joblib",
+      "model_seed": 271021,
+      "numeric": [
+        "Administrative",
+        "Administrative_Duration",
+        "Informational",
+        "Informational_Duration"
+      ],
+      "categorical": [],
+      "numeric_imputation_medians": [
+        1.0,
+        7.1,
+        0.0,
+        0.0
+      ],
+      "training_categories": [],
+      "iterations": 100,
+      "training_count": 6165,
+      "trained_on": "role=0 only"
+    },
+    {
+      "source_index": 2,
+      "name": "page_exit_metrics",
+      "file": "model_2_page_exit_metrics.joblib",
+      "model_seed": 271022,
+      "numeric": [
+        "BounceRates",
+        "ExitRates"
+      ],
+      "categorical": [],
+      "numeric_imputation_medians": [
+        0.003174603,
+        0.025
+      ],
+      "training_categories": [],
+      "iterations": 100,
+      "training_count": 6165,
+      "trained_on": "role=0 only"
+    },
+    {
+      "source_index": 3,
+      "name": "session_context",
+      "file": "model_3_session_context.joblib",
+      "model_seed": 271023,
+      "numeric": [
+        "SpecialDay"
+      ],
+      "categorical": [
+        "Month",
+        "OperatingSystems",
+        "Browser",
+        "Region",
+        "TrafficType",
+        "VisitorType",
+        "Weekend"
+      ],
+      "numeric_imputation_medians": [
+        0.0
+      ],
+      "training_categories": [
+        [
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jul",
+          "June",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "18",
+          "19",
+          "2",
+          "20",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "New_Visitor",
+          "Other",
+          "Returning_Visitor"
+        ],
+        [
+          "False",
+          "True"
+        ]
+      ],
+      "iterations": 100,
+      "training_count": 6165,
+      "trained_on": "role=0 only"
+    }
+  ],
+  "fusion": {
+    "optimization": "SLSQP with analytic gradient for convex validation Brier objective",
+    "solver_success": true,
+    "solver_message": "Optimization terminated successfully",
+    "solver_iterations": 13,
+    "duality_gap_bound": 1.214306433183765e-17,
+    "raw_simplex_weights": [
+      0.25522035132927934,
+      4.849323968514747e-17,
+      0.32133408527986523,
+      0.4234455633908555
+    ],
+    "uniform_fraction": 0.2,
+    "frozen_weights": [
+      0.2541762810634235,
+      0.050000000000000044,
+      0.3070672682238922,
+      0.3887564507126844
+    ],
+    "validation_brier_raw": 0.1195730418627028,
+    "validation_brier_frozen": 0.11969921130649787,
+    "validation_brier_uniform": 0.12071922772875847,
+    "validation_brier_sources": [
+      0.12525706974623246,
+      0.12915689815661438,
+      0.12421818590502579,
+      0.12390647948163801
+    ],
+    "loss_convention": "(p_positive-y)^2, equal to one-half of two-class vector Brier loss"
+  },
+  "exact_row_overlap": {
+    "distinct_profiles_in_multiple_roles": 0,
+    "rows_in_profiles_spanning_roles": 0,
+    "evaluation_rows_matching_training_profile": 0
+  },
+  "retained_feature_profile_overlap": {
+    "distinct_profiles_in_multiple_roles": 0,
+    "rows_in_profiles_spanning_roles": 0,
+    "evaluation_rows_matching_training_profile": 0
+  },
+  "elapsed_seconds": 4.767679997999949,
+  "evaluation_outcomes_used_for_model_or_weight_selection": false,
+  "evaluation_outcomes_used_for_stratification": true
+}

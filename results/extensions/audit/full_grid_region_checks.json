@@ -1,0 +1,7 @@
+{
+  "matched_audits_checked": 200,
+  "fixed_rho_omission_preserves_slope_intervals": true,
+  "reallocation_tightens_slope_intervals": true,
+  "endpoint_within_bernstein_up_to_outward_allowance": true,
+  "primary_reference_region_within_fixed_rho_omission": true
+}

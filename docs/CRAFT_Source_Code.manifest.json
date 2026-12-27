@@ -1,0 +1,160 @@
+{
+  "files": [
+    {
+      "path": "research/README.md",
+      "lines": 19,
+      "sha256": "2e6bd77f4d150cf5923fd9f9425ea2d5fd2687064e4fafe1ba2cebbb69837850",
+      "start_page": 4,
+      "end_page": 4
+    },
+    {
+      "path": "research/build_policy_explorer.py",
+      "lines": 565,
+      "sha256": "74481d271d33f793203fcb26c6f8fb33e2bf887334d6a40ec8a3b2375dbeea62",
+      "start_page": 5,
+      "end_page": 20
+    },
+    {
+      "path": "research/environment.json",
+      "lines": 28,
+      "sha256": "04bf6b444dda7f11230e3598643f882a60be0a60d9808d4099de4b01d52e0980",
+      "start_page": 21,
+      "end_page": 21
+    },
+    {
+      "path": "research/extension_ambiguity_certificate.py",
+      "lines": 197,
+      "sha256": "ba2a247ffbcfd08c648eca033755360e2942111f03bebdb10e29638e044bbfd5",
+      "start_page": 22,
+      "end_page": 25
+    },
+    {
+      "path": "research/extension_audit_ablation.py",
+      "lines": 453,
+      "sha256": "5d0c43e44ef51b9ac70b7d4d8ccf38bf13335f5d4ac54d744a8414864dc9e652",
+      "start_page": 26,
+      "end_page": 35
+    },
+    {
+      "path": "research/extension_model_sensitivity.py",
+      "lines": 141,
+      "sha256": "389edccf900c3d1de581105c9ac3bcd89fb48369b487480a20ade5edec7cc37f",
+      "start_page": 36,
+      "end_page": 38
+    },
+    {
+      "path": "research/extension_portfolio_analysis.py",
+      "lines": 751,
+      "sha256": "612b69732293a7c4b11825ba633a1ec9a41a8987d0e6c39ff7c778642bb0ceaf",
+      "start_page": 39,
+      "end_page": 54
+    },
+    {
+      "path": "research/extension_refinement_stress.py",
+      "lines": 630,
+      "sha256": "0f3e3fe970e230a7e88a86aa304927ebfecb9490149a626af98ca2d3da7f3d42",
+      "start_page": 55,
+      "end_page": 67
+    },
+    {
+      "path": "research/extension_reporting.py",
+      "lines": 101,
+      "sha256": "712a06e4453ad1b8842677ed7ffd82eb0ba212e4b78f1e276d806d8bb43288da",
+      "start_page": 68,
+      "end_page": 70
+    },
+    {
+      "path": "research/policy_audit.py",
+      "lines": 341,
+      "sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc",
+      "start_page": 71,
+      "end_page": 77
+    },
+    {
+      "path": "research/prepare_information_views.py",
+      "lines": 412,
+      "sha256": "510cc7224f44fc8e42194f8648ff371eec348d41edf020539eb2f0356a71f883",
+      "start_page": 78,
+      "end_page": 86
+    },
+    {
+      "path": "research/protocol.json",
+      "lines": 52,
+      "sha256": "d90fb5a496c8b7fbd8d7a937040eca58fa7bd89c0e40905e1377e84885132b59",
+      "start_page": 87,
+      "end_page": 88
+    },
+    {
+      "path": "research/report_policy_study.py",
+      "lines": 806,
+      "sha256": "a80f6dafee0bc263bdb39495165d633799f82c5399b084a8927235a015fac82c",
+      "start_page": 89,
+      "end_page": 105
+    },
+    {
+      "path": "research/requirements.txt",
+      "lines": 10,
+      "sha256": "82d86e2447d8f8c28a5d13f648e44cf6bab698f975b1f548ae47b8747280aec2",
+      "start_page": 106,
+      "end_page": 106
+    },
+    {
+      "path": "research/requirements_information_views.txt",
+      "lines": 5,
+      "sha256": "c8513d42a04635fdd9b0cca3517ceb82b9d97c1d3a55509140cda54435e7f3a6",
+      "start_page": 107,
+      "end_page": 107
+    },
+    {
+      "path": "research/run_policy_scaling.py",
+      "lines": 294,
+      "sha256": "f6ff02f335cd05f181015a12539c6ba6709ca43b08fd3c9d7cc2db9c2f63a121",
+      "start_page": 108,
+      "end_page": 113
+    },
+    {
+      "path": "research/run_policy_study.py",
+      "lines": 240,
+      "sha256": "9b0a6bdd6cfbed93d7d1461f8fe181d2a1729b172de6042da9ff3591fb82aa58",
+      "start_page": 114,
+      "end_page": 118
+    },
+    {
+      "path": "research/solver_joint.py",
+      "lines": 578,
+      "sha256": "ad799f1df8e76aa7db985120228d7a972aaf0a974cc0784fe20c336d1b28d64b",
+      "start_page": 119,
+      "end_page": 130
+    },
+    {
+      "path": "research/verify_ambiguity_certificate.py",
+      "lines": 49,
+      "sha256": "254fd75cd64c3b1cf8bb976550af40f26483c102873b14ff3283d51da3caf260",
+      "start_page": 131,
+      "end_page": 132
+    },
+    {
+      "path": "research/verify_policy_audit.py",
+      "lines": 551,
+      "sha256": "748c3cc1bff1c63cb8e48ff47f96cec16e69dc00f18fe01c079430cd158dc391",
+      "start_page": 133,
+      "end_page": 144
+    },
+    {
+      "path": "research/verify_policy_explorer.cjs",
+      "lines": 277,
+      "sha256": "83c506a371871a1e1e7188cae2a423896d60883d9df4a89ea522f026d2eb3fb3",
+      "start_page": 145,
+      "end_page": 150
+    },
+    {
+      "path": "results/extensions/audit/derive_saved_checks.py",
+      "lines": 85,
+      "sha256": "bfa96d53570681a7287d8a9ee55d742c8ae0bb5b3d461ffa94cf76c9e3996e0e",
+      "start_page": 151,
+      "end_page": 152
+    }
+  ],
+  "pages": 152,
+  "source_line_count": 6585
+}

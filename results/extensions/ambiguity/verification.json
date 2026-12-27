@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "census_quadratic": true,
+    "one_hidden_binary_exact_minimax": true,
+    "explicit_simplex_witness": true,
+    "strict_audit_feasibility": true,
+    "hidden_payload_invariance": true
+  },
+  "all_passed": true,
+  "analytic_minimax": 0.20611156465487449,
+  "reported_lower": 0.20611156166211936,
+  "reported_upper": 0.20611156504861095,
+  "hidden_probability_interval": [
+    0.0,
+    1.0
+  ]
+}

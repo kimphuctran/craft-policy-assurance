@@ -1,0 +1,114 @@
+{
+  "protocol_date": "2026-12-27",
+  "dataset": "iranian_churn",
+  "design": "Fixed retrospective preparation protocol; not public preregistration.",
+  "sources": [
+    {
+      "name": "usage_activity",
+      "numeric": [
+        "Seconds of Use",
+        "Frequency of use",
+        "Frequency of SMS",
+        "Distinct Called Numbers"
+      ],
+      "categorical": []
+    },
+    {
+      "name": "service_issues",
+      "numeric": [
+        "Call Failure"
+      ],
+      "categorical": [
+        "Complains"
+      ]
+    },
+    {
+      "name": "account_context",
+      "numeric": [
+        "Subscription Length",
+        "Charge Amount",
+        "Age"
+      ],
+      "categorical": [
+        "Tariff Plan"
+      ]
+    }
+  ],
+  "excluded_columns": {
+    "Customer Value": "Calculated value with insufficient construction detail; excluded conservatively, not asserted to be proven label leakage.",
+    "Status": "Active/non-active service state; omitted conservatively to avoid reliance on a close outcome proxy. UCI describes all inputs as months 1-9.",
+    "Age Group": "Redundant age encoding; retain numeric Age in account_context only.",
+    "Churn": "Outcome, never an input."
+  },
+  "model": "sklearn.ensemble.HistGradientBoostingClassifier",
+  "model_settings": {
+    "learning_rate": 0.05,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "max_bins": 255,
+    "early_stopping": false,
+    "class_weight": null
+  },
+  "preprocessing": "Train-only median imputation for numeric columns; train-only ordinal category encoding; unseen categories map to missing.",
+  "seeds": [
+    27101,
+    27102,
+    27103,
+    27104,
+    27105
+  ],
+  "split_fractions": {
+    "train": 0.5,
+    "validation": 0.2,
+    "evaluation": 0.3
+  },
+  "split_method": "StratifiedGroupKFold with 10 shuffled folds; folds 0-4 train, 5-6 validation, 7-9 evaluation. Groups are identical retained predictor profiles, created without outcomes. Fractions are approximate.",
+  "split_seed_rule": "StratifiedGroupKFold shuffle seed=s; model seed=s*10+source_index.",
+  "role_encoding": {
+    "train": 0,
+    "validation": 1,
+    "evaluation": 2
+  },
+  "fusion": "Validation-only simplex Brier minimization, then 0.8*optimum + 0.2*uniform; no refit.",
+  "setting": "Retrospective churn prediction from usage, service-issue and account information views.",
+  "limitations": [
+    "The three sources are authored feature groups within one telecom archive, not three providers or independent systems.",
+    "UCI states inputs aggregate the first nine months and churn is recorded at month twelve, leaving a three-month planning gap.",
+    "Released rows do not contain individual dates or a customer identifier; chronological validation and repeated-customer auditing cannot be reconstructed.",
+    "No observed retention intervention, treatment effect, monetary value or contact cost is available.",
+    "Repeated retained predictor profiles stay in one partition. Identical profiles need not be duplicate people, so no rows are deleted."
+  ],
+  "replication_unit": "Five repeated partitions of one public archive, not five independent populations.",
+  "duplicate_policy": "Retain all records; identical retained predictor profiles, including discordant-label records, share one split role. No person-ID deduplication is claimed.",
+  "predictor_profile_groups": {
+    "number_of_groups": 2826,
+    "groups_with_multiple_rows": 168,
+    "rows_in_groups_with_multiple_rows": 492,
+    "maximum_group_size": 12,
+    "groups_with_discordant_labels": 22,
+    "grouping_fields": [
+      "Seconds of Use",
+      "Frequency of use",
+      "Frequency of SMS",
+      "Distinct Called Numbers",
+      "Call Failure",
+      "Complains",
+      "Subscription Length",
+      "Charge Amount",
+      "Age",
+      "Tariff Plan"
+    ],
+    "grouping_uses_outcome": false
+  },
+  "program_sha256": "510cc7224f44fc8e42194f8648ff371eec348d41edf020539eb2f0356a71f883",
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}

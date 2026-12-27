@@ -1,0 +1,6 @@
+variant,source_cases,audits,necessity,replacement,unresolved,covered_audits,wrong_necessity,wrong_replacement,invalid_source_regions,summed_worker_seconds
+primary_endpoint,700,200,222,63,415,199,0,0,0,
+bernstein,700,200,211,52,437,200,0,0,0,332.58484496100937
+drop_rho_fixed,700,200,219,61,420,200,0,0,0,395.4550222960115
+drop_rho_reallocated,700,200,224,63,413,200,0,0,0,398.79253124898787
+uniform_design,700,200,168,28,504,199,0,0,0,299.6613340240074

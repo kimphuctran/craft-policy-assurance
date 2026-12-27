@@ -1,0 +1,44 @@
+{
+  "decision": "replacement within declared tolerance",
+  "source": "account_context",
+  "dataset": "Iranian Churn",
+  "partition": 27101,
+  "cohort_size": 945,
+  "verified_outcomes": 759,
+  "mask_seed": 1291010,
+  "loss": "half-vector-Brier",
+  "tolerance": 0.0,
+  "audit_alpha": 0.05,
+  "inference_scope": "declared recorded cohort and frozen mixture; no guarantee on a new cohort",
+  "policy_family": "all redistributions of removed mass; original survivor weights retained",
+  "incumbent_weights": {
+    "usage_activity": 0.5148065706199758,
+    "service_issues": 0.3984104174054113,
+    "account_context": 0.086783011974613
+  },
+  "executable_weights": {
+    "usage_activity": 0.6015895825945888,
+    "service_issues": 0.3984104174054113,
+    "account_context": 0.0
+  },
+  "redistribution": {
+    "usage_activity": 1.0,
+    "service_issues": 0.0
+  },
+  "uniform_rule_interval": [
+    5.281160800226872e-05,
+    0.0009654144514065284
+  ],
+  "proportional_rule_interval": [
+    -6.217010761747202e-05,
+    0.0008275555832800525
+  ],
+  "replacement_interval": [
+    -0.0008273749314607959,
+    -2.0906293712272934e-05
+  ],
+  "necessity_lower": -0.0008273749414822648,
+  "necessity_upper": -0.0008273748070678623,
+  "rounding_note": "Unrounded numbers determine decisions; displayed numbers are descriptive.",
+  "record_sha256": "bc0071fe2cd7572a23246f63e3c4bf9bd5eacd19a0d536292c99753227ee521b"
+}

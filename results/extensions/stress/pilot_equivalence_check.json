@@ -1,0 +1,10 @@
+{
+  "case": "near_redundant_boundary_m4_c3_s91431",
+  "canonical_core_matches_paired_refinement": true,
+  "core_lower": -0.016458633037141554,
+  "paired_lower": -0.016458633037141554,
+  "core_upper": -0.016458632601817617,
+  "paired_upper": -0.016458632601817617,
+  "core_splits": 5,
+  "paired_splits": 5
+}

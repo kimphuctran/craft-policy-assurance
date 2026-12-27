@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets, and record the Git commit used."
+type: software
+title: "CRAFT: Policy-aware risk assurance for source-removal decisions under selective verification"
+authors:
+  - family-names: Tran
+    given-names: Kim Phuc
+    orcid: "https://orcid.org/0000-0002-6005-1497"
+repository-code: "https://github.com/kimphuctran/craft-policy-assurance"
+url: "https://kimphuctran.github.io/craft-policy-assurance/"
+abstract: >-
+  Algorithms, data preparations and reproducible experiments for certifying
+  source-removal statements over continuous redistribution policies under
+  selective outcome verification. The repository includes lower certificates,
+  executable replacement policies, feasible-reference ambiguity diagnostics,
+  public tabular benchmarks and a saved-result explorer.
+keywords:
+  - decision support
+  - source fusion
+  - selective verification
+  - explainable artificial intelligence
+  - risk certification

@@ -1,0 +1,48 @@
+{
+  "status": "Solved",
+  "reference_valid": true,
+  "lower": 2.0270380391048068e-05,
+  "upper": 2.0271844843772546e-05,
+  "policy": [
+    0.9999996273813775,
+    1.4580408515859517e-08,
+    3.5803821401766813e-07
+  ],
+  "optimizer_value": 2.0271815586520462e-05,
+  "reference_validation": {
+    "valid": true,
+    "mixing": 1.838865870588294e-06,
+    "minimum_slack": 3.3002782076196197e-09,
+    "equality_residual": 2.220446049250313e-16,
+    "margin": 1.0405637698581694e-09
+  },
+  "reference_moment": [
+    0.00011702380860561514,
+    0.0008035580370397822,
+    0.000555468343932094,
+    0.12282561030080383
+  ],
+  "reference_minimizer": [
+    1.0,
+    0.0,
+    1.1102230246251565e-16
+  ],
+  "reference_qp_gap": 1.0001269011908603e-11,
+  "arithmetic_allowance": 1.2743016604903814e-09,
+  "seconds": 0.1875622609986749,
+  "witness_path": "results/extensions/ambiguity/witnesses/online_shoppers_27101_1191014_1.npz",
+  "witness_sha256": "8eb1ed07583583f0a9795a95e007743c1382060d32306cdc1000fd000ca6149e",
+  "dataset": "online_shoppers",
+  "seed": 27101,
+  "source": 1,
+  "source_name": "support_navigation",
+  "fraction": 0.8,
+  "mask_seed": 1191014,
+  "n": 3699,
+  "n_verified": 2888,
+  "primary_L_lower": -0.0003037556745274,
+  "primary_L_upper": -0.0003037555053208,
+  "primary_replacement_upper": 2.027182971144069e-05,
+  "no_uniform_replacement": true,
+  "primary_source_was_unresolved": true
+}

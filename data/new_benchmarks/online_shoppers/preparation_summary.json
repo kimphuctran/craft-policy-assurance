@@ -1,0 +1,133 @@
+{
+  "dataset": "online_shoppers",
+  "row_count": 12330,
+  "positives": 1908,
+  "sources": 4,
+  "splits": [
+    {
+      "seed": 27101,
+      "role_counts": {
+        "train": 6165,
+        "validation": 2466,
+        "evaluation": 3699
+      },
+      "frozen_weights": [
+        0.20689265622420616,
+        0.05,
+        0.3793430765610436,
+        0.36376426721475036
+      ],
+      "validation_brier": 0.11967265274174155,
+      "exact_row_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      },
+      "retained_feature_profile_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      }
+    },
+    {
+      "seed": 27102,
+      "role_counts": {
+        "train": 6165,
+        "validation": 2466,
+        "evaluation": 3699
+      },
+      "frozen_weights": [
+        0.2541762810634235,
+        0.050000000000000044,
+        0.3070672682238922,
+        0.3887564507126844
+      ],
+      "validation_brier": 0.11969921130649787,
+      "exact_row_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      },
+      "retained_feature_profile_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      }
+    },
+    {
+      "seed": 27103,
+      "role_counts": {
+        "train": 6165,
+        "validation": 2466,
+        "evaluation": 3699
+      },
+      "frozen_weights": [
+        0.3001244356599321,
+        0.05000000000000004,
+        0.3371886825207556,
+        0.31268688181931237
+      ],
+      "validation_brier": 0.11955378941060109,
+      "exact_row_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      },
+      "retained_feature_profile_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      }
+    },
+    {
+      "seed": 27104,
+      "role_counts": {
+        "train": 6165,
+        "validation": 2466,
+        "evaluation": 3699
+      },
+      "frozen_weights": [
+        0.31079075060125994,
+        0.05000000000000001,
+        0.35229663786719495,
+        0.2869126115315451
+      ],
+      "validation_brier": 0.11983296262802912,
+      "exact_row_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      },
+      "retained_feature_profile_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      }
+    },
+    {
+      "seed": 27105,
+      "role_counts": {
+        "train": 6165,
+        "validation": 2466,
+        "evaluation": 3699
+      },
+      "frozen_weights": [
+        0.24408805993906785,
+        0.05,
+        0.34603918662731326,
+        0.35987275343361896
+      ],
+      "validation_brier": 0.11898534824770188,
+      "exact_row_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      },
+      "retained_feature_profile_overlap": {
+        "distinct_profiles_in_multiple_roles": 0,
+        "rows_in_profiles_spanning_roles": 0,
+        "evaluation_rows_matching_training_profile": 0
+      }
+    }
+  ]
+}

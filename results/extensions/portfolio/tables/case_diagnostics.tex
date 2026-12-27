@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3pt}
+\caption{Recorded diagnostic rows, all from Iranian Churn partition 27101. Each audit is identified by its expected fraction and mask index. M denotes two positive fixed-rule lower bounds with an improving complete-reference removal; V denotes positive vertex lower bounds with such a removal; O denotes certified opposite policy signs. Proportional and uniform columns are fixed-policy lower bounds, the vertex column is the smallest vertex lower bound, and the final columns are the global lower, candidate upper and complete-reference minimum. Full-precision values accompany the table as data.}
+\label{tab:extension_cases}
+\begin{tabularx}{\textwidth}{lXrrrrrr}
+\toprule
+ID & Source; audit & \shortstack{Prop.\\lower} & \shortstack{Unif.\\lower} & \shortstack{Vertex\\lower} & $\underline L$ & $\overline u$ & $\min_r B$ \\
+\midrule
+E1 & Service issues; 0.95/1 (V) & -0.000455 & -0.000595 & 5.43e-05 & -0.000932 & 0.00111 & -0.000298 \\
+E2 & Account context; 0.80/0 (O) & -6.22e-05 & 5.28e-05 & -0.000827 & -0.000827 & -2.09e-05 & -0.000343 \\
+E3 & Account context; 0.80/4 (M) & 9.59e-07 & 9.65e-05 & -0.000558 & -0.000558 & 0.000248 & -0.000343 \\
+E4 & Account context; 0.95/0 (M,O) & 0.000183 & 0.000306 & -0.00057 & -0.00057 & -2.51e-05 & -0.000343 \\
+E5 & Account context; 0.95/1 (M) & 0.000326 & 0.000448 & -0.000417 & -0.000417 & 0.000119 & -0.000343 \\
+E6 & Account context; 0.95/2 (M,O) & 6.99e-05 & 0.000167 & -0.000546 & -0.000546 & -0.000271 & -0.000343 \\
+E7 & Account context; 0.95/3 (M,O) & 0.000173 & 0.000276 & -0.00052 & -0.00052 & -1.26e-05 & -0.000343 \\
+E8 & Account context; 0.95/4 (M) & 0.000366 & 0.000486 & -0.000409 & -0.000409 & 6.23e-05 & -0.000343 \\
+\bottomrule
+\end{tabularx}
+\end{table}

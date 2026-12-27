@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "dataset": "online_shoppers",
+      "seed": 27101,
+      "checks": "passed",
+      "model_files": 4
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27102,
+      "checks": "passed",
+      "model_files": 4
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27103,
+      "checks": "passed",
+      "model_files": 4
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27104,
+      "checks": "passed",
+      "model_files": 4
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27105,
+      "checks": "passed",
+      "model_files": 4
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27101,
+      "checks": "passed",
+      "model_files": 3
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27102,
+      "checks": "passed",
+      "model_files": 3
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27103,
+      "checks": "passed",
+      "model_files": 3
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27104,
+      "checks": "passed",
+      "model_files": 3
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27105,
+      "checks": "passed",
+      "model_files": 3
+    }
+  ],
+  "reload_replay": "Final source of seed27101, first37 rows, each dataset: byte-exact probability match.",
+  "evaluation_metrics_computed": false
+}

@@ -1,0 +1,124 @@
+{
+  "study": "Additional source-portfolio and held-out transfer analysis",
+  "protocol_date": "2026-12-27",
+  "status": "Specified before computing extension outputs; configured after the primary study and the supplied manuscript review",
+  "external_preregistration": false,
+  "primary_files_read_only": true,
+  "datasets": [
+    "online_shoppers",
+    "iranian_churn"
+  ],
+  "partition_seeds": [
+    27101,
+    27102,
+    27103,
+    27104,
+    27105
+  ],
+  "baseline_models": [
+    "individual frozen views",
+    "frozen mixture",
+    "unmixed validation-optimal mixture",
+    "training-class-prior predictor"
+  ],
+  "metrics": {
+    "half_brier": "mean squared positive-class probability error",
+    "accuracy": "argmax of the two class probabilities, ties assigned to class 0",
+    "auc": "empirical ROC AUC with half-credit for tied positive-negative pairs"
+  },
+  "coalition_game": {
+    "players": "frozen predictive source views",
+    "nonempty_prediction": "incumbent frozen weights restricted to coalition and renormalized to sum one",
+    "empty_prediction": "class proportion in original training role only",
+    "value": "empty-coalition risk minus coalition risk on complete evaluation references",
+    "calculation": "exact Shapley factorial-weight enumeration over all coalitions; no learning or imputation within coalitions",
+    "scope": "source-coalition game; not SAGE or a universal source-necessity claim"
+  },
+  "permutation": {
+    "seeds": [
+      740001,
+      740002,
+      740003,
+      740004,
+      740005,
+      740006,
+      740007,
+      740008,
+      740009,
+      740010,
+      740011,
+      740012,
+      740013,
+      740014,
+      740015,
+      740016,
+      740017,
+      740018,
+      740019,
+      740020
+    ],
+    "unit": "one source output vector permuted among evaluation rows; all other source outputs and incumbent weights unchanged",
+    "contrast": "permuted mixture half-Brier minus incumbent half-Brier",
+    "summary": "mean and standard deviation of twenty fixed permutations; descriptive Monte Carlo spread, not a population confidence interval"
+  },
+  "domain_comparison": {
+    "restricted": "retain every survivor incumbent weight, redistribute only removed weight",
+    "unrestricted": "optimize all survivor weights over their full probability simplex",
+    "outcomes": "complete evaluation references; retrospective oracle comparator",
+    "solver": "shared simplex_qp with independent tangent lower bracket; no primary code changes"
+  },
+  "tolerance_sensitivity": {
+    "absolute_tau_grid": [
+      -0.002,
+      -0.001,
+      -0.0005,
+      -0.0001,
+      0.0,
+      0.0001,
+      0.0005,
+      0.001,
+      0.002,
+      0.005
+    ],
+    "strict_margin": 1e-08,
+    "necessity": "retained valid global lower > tau + strict_margin",
+    "replacement": "retained valid candidate upper < tau - strict_margin",
+    "interpretation": "partial-audit counts conservative because the primary lower search stopped on a zero sign; no reoptimization or hidden-label threshold selection",
+    "relative_threshold": "tau/R0 displayed only retrospectively using the complete-reference incumbent risk; never an input to partial certification"
+  },
+  "case_table": "Union of menu-positive/improving-minimum cases, vertex-positive/improving-minimum cases, and certified opposite-sign cases; include all matching rows without selection",
+  "transfer": {
+    "partition_rule": "SHA-256 of CRAFT-portfolio-transfer-v1|dataset|predictor_group_id; first digest byte <128 assigns group to A, otherwise B; same assignment across original partitions",
+    "uses_outcomes_to_split": false,
+    "learn": "construct an audit region on A only and obtain independently upper-certified replacement policy from A; no B outcomes or hidden A outcomes passed to policy learner",
+    "evaluation": "apply unchanged candidate policy to B; report all candidates and certified-on-A subset separately; no transport guarantee",
+    "fractions": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "masks_per_fraction": 3,
+    "audit_design": "same disagreement-percentile Bernoulli design as primary; probabilities use A predictions only, cap .98",
+    "mask_seed_formula": "8600000 + dataset_index*100000 + (partition_seed-27101)*1000 + round(100*fraction)*10 + repetition",
+    "alpha": 0.05,
+    "certificate_threshold": 0.0,
+    "strict_margin": 1e-08,
+    "expected_audit_cohorts": 90,
+    "expected_source_rows": 315,
+    "source_policy_family": "complete removed-mass redistribution simplex",
+    "timing": "not a benchmark; one source replacement solve per case",
+    "dependence": "original partitions overlap; repeated masks and source cases are not independent population samples"
+  },
+  "plotting": {
+    "minimum_fontsize_points": 10,
+    "export": [
+      "vector PDF",
+      "PNG"
+    ]
+  },
+  "no_user_or_economic_outcomes": true,
+  "core_sha256": {
+    "research/policy_audit.py": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc",
+    "research/solver_joint.py": "ad799f1df8e76aa7db985120228d7a972aaf0a974cc0784fe20c336d1b28d64b"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "systems": 12,
+  "source_census_cases": 43,
+  "audit_source_cases": 258,
+  "aggregates": [
+    {
+      "mode": "heterogeneous_grouped",
+      "evaluations": 210,
+      "necessity": 70,
+      "replacement": 25,
+      "unresolved": 115,
+      "wrong_necessity": 0,
+      "wrong_replacement": 0
+    },
+    {
+      "mode": "heterogeneous_month_blocked",
+      "evaluations": 24,
+      "necessity": 4,
+      "replacement": 9,
+      "unresolved": 11,
+      "wrong_necessity": 0,
+      "wrong_replacement": 0
+    },
+    {
+      "mode": "hgb_month_blocked",
+      "evaluations": 24,
+      "necessity": 5,
+      "replacement": 4,
+      "unresolved": 15,
+      "wrong_necessity": 0,
+      "wrong_replacement": 0
+    }
+  ],
+  "warnings": [
+    {
+      "dataset": "iranian_churn",
+      "seed": 27102,
+      "mode": "heterogeneous_grouped",
+      "source": "account_context",
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (400) reached and the optimization hasn't converged yet."
+      ]
+    }
+  ],
+  "code_sha256": "389edccf900c3d1de581105c9ac3bcd89fb48369b487480a20ade5edec7cc37f"
+}

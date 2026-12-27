@@ -1,0 +1,576 @@
+{
+  "protocol": {
+    "study": "Post-review multiclass refinement stress panel",
+    "role": "Computational diagnostic; not confirmatory business-effect evidence",
+    "fixed_before_execution": true,
+    "no_outcome_based_seed_selection": true,
+    "workloads": [
+      {
+        "index": 0,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m4_c3_s91431"
+      },
+      {
+        "index": 1,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m4_c3_s91432"
+      },
+      {
+        "index": 2,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m4_c3_s91433"
+      },
+      {
+        "index": 3,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m4_c5_s91431"
+      },
+      {
+        "index": 4,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m4_c5_s91432"
+      },
+      {
+        "index": 5,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m4_c5_s91433"
+      },
+      {
+        "index": 6,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m4_c10_s91431"
+      },
+      {
+        "index": 7,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m4_c10_s91432"
+      },
+      {
+        "index": 8,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m4_c10_s91433"
+      },
+      {
+        "index": 9,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m8_c3_s91431"
+      },
+      {
+        "index": 10,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m8_c3_s91432"
+      },
+      {
+        "index": 11,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m8_c3_s91433"
+      },
+      {
+        "index": 12,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m8_c5_s91431"
+      },
+      {
+        "index": 13,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m8_c5_s91432"
+      },
+      {
+        "index": 14,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m8_c5_s91433"
+      },
+      {
+        "index": 15,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m8_c10_s91431"
+      },
+      {
+        "index": 16,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m8_c10_s91432"
+      },
+      {
+        "index": 17,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m8_c10_s91433"
+      },
+      {
+        "index": 18,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m16_c3_s91431"
+      },
+      {
+        "index": 19,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m16_c3_s91432"
+      },
+      {
+        "index": 20,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m16_c3_s91433"
+      },
+      {
+        "index": 21,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m16_c5_s91431"
+      },
+      {
+        "index": 22,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m16_c5_s91432"
+      },
+      {
+        "index": 23,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m16_c5_s91433"
+      },
+      {
+        "index": 24,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91431,
+        "case_id": "near_redundant_boundary_m16_c10_s91431"
+      },
+      {
+        "index": 25,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91432,
+        "case_id": "near_redundant_boundary_m16_c10_s91432"
+      },
+      {
+        "index": 26,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "near_redundant_boundary",
+        "seed": 91433,
+        "case_id": "near_redundant_boundary_m16_c10_s91433"
+      },
+      {
+        "index": 27,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m4_c3_s91431"
+      },
+      {
+        "index": 28,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m4_c3_s91432"
+      },
+      {
+        "index": 29,
+        "n": 160,
+        "m": 4,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m4_c3_s91433"
+      },
+      {
+        "index": 30,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m4_c5_s91431"
+      },
+      {
+        "index": 31,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m4_c5_s91432"
+      },
+      {
+        "index": 32,
+        "n": 160,
+        "m": 4,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m4_c5_s91433"
+      },
+      {
+        "index": 33,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m4_c10_s91431"
+      },
+      {
+        "index": 34,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m4_c10_s91432"
+      },
+      {
+        "index": 35,
+        "n": 160,
+        "m": 4,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m4_c10_s91433"
+      },
+      {
+        "index": 36,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m8_c3_s91431"
+      },
+      {
+        "index": 37,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m8_c3_s91432"
+      },
+      {
+        "index": 38,
+        "n": 160,
+        "m": 8,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m8_c3_s91433"
+      },
+      {
+        "index": 39,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m8_c5_s91431"
+      },
+      {
+        "index": 40,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m8_c5_s91432"
+      },
+      {
+        "index": 41,
+        "n": 160,
+        "m": 8,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m8_c5_s91433"
+      },
+      {
+        "index": 42,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m8_c10_s91431"
+      },
+      {
+        "index": 43,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m8_c10_s91432"
+      },
+      {
+        "index": 44,
+        "n": 160,
+        "m": 8,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m8_c10_s91433"
+      },
+      {
+        "index": 45,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m16_c3_s91431"
+      },
+      {
+        "index": 46,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m16_c3_s91432"
+      },
+      {
+        "index": 47,
+        "n": 160,
+        "m": 16,
+        "c": 3,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m16_c3_s91433"
+      },
+      {
+        "index": 48,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m16_c5_s91431"
+      },
+      {
+        "index": 49,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m16_c5_s91432"
+      },
+      {
+        "index": 50,
+        "n": 160,
+        "m": 16,
+        "c": 5,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m16_c5_s91433"
+      },
+      {
+        "index": 51,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91431,
+        "case_id": "heterogeneous_m16_c10_s91431"
+      },
+      {
+        "index": 52,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91432,
+        "case_id": "heterogeneous_m16_c10_s91432"
+      },
+      {
+        "index": 53,
+        "n": 160,
+        "m": 16,
+        "c": 10,
+        "regime": "heterogeneous",
+        "seed": 91433,
+        "case_id": "heterogeneous_m16_c10_s91433"
+      }
+    ],
+    "pilot_indices": [
+      0,
+      24,
+      51
+    ],
+    "independent_bernoulli_audit_probability": 0.5,
+    "alpha": 0.05,
+    "removed_source": 0,
+    "removed_source_mass": 0.35,
+    "survivor_weights": "0.65 times normalized (1+0.25 sin(k)), k=1,...,M-1",
+    "latent_features": 6,
+    "near_redundant_perturbation": 0.03,
+    "near_boundary_outcome_probabilities": "Incumbent mixture; sampled categorical outcomes, not soft observed labels",
+    "heterogeneous_outcome_probabilities": "Base softmax regression; deterministic heterogeneous source perturbations",
+    "coefficient_specification": "Exact deterministic trigonometric coefficients in generated_workload; independent SeedSequence child streams for features, labels and mask",
+    "policy_family": "Complete survivor redistribution simplex",
+    "necessity": {
+      "stop_on_sign": false,
+      "max_splits": 64,
+      "gap_tolerance": 1e-06
+    },
+    "lipschitz_comparison": "Same curvature-guided cover and same raw point-oracle values; global L2 range-gradient bound; all queried points used; inherited cell bounds retained",
+    "local_search": {
+      "subset": "First prespecified seed in every regime/M/C cell (18 cases)",
+      "starts": [
+        "uniform",
+        "first survivor vertex",
+        "last survivor vertex"
+      ],
+      "optimizer": "Nested-LP SLSQP, analytic active-envelope gradient, heuristic only",
+      "maxiter": 50,
+      "ftol": 1e-10,
+      "output": "Projected feasible policy and independently evaluated upper bracket, never a global lower certificate"
+    },
+    "per_worker_timeout_seconds": 300,
+    "memory": "Separate fresh process per workload; imported-library baseline RSS, phase ru_maxrss and final process peak; cached support matrices reported separately",
+    "threads": {
+      "BLAS": 1,
+      "OpenMP": 1,
+      "HiGHS": 1,
+      "Clarabel": 1
+    },
+    "hard_label_diagnostic": {
+      "n": 10,
+      "m": [
+        3,
+        4
+      ],
+      "c": 3,
+      "seeds": [
+        91601,
+        91602,
+        91603
+      ],
+      "regime": "heterogeneous",
+      "pi": 0.5,
+      "boxes": [
+        "ordinary audit box",
+        "controlled slice centered on a hard-label moment, halfwidth 0.03 of hidden coordinate range"
+      ],
+      "policies": [
+        "proportional",
+        "uniform",
+        "first vertex",
+        "last vertex"
+      ],
+      "caveat": "Controlled slice uses complete labels to construct a geometry example; it is not an operational audit or decomposition of recorded unresolved cases"
+    },
+    "arithmetic": "Ordinary float64 guards and numerical checks, not interval-arithmetic proofs"
+  },
+  "source_sha256_at_registration": "0f3e3fe970e230a7e88a86aa304927ebfecb9490149a626af98ca2d3da7f3d42",
+  "primary_sha256": {
+    "research/protocol.json": "d90fb5a496c8b7fbd8d7a937040eca58fa7bd89c0e40905e1377e84885132b59",
+    "research/policy_audit.py": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc",
+    "research/solver_joint.py": "ad799f1df8e76aa7db985120228d7a972aaf0a974cc0784fe20c336d1b28d64b",
+    "research/run_policy_study.py": "9b0a6bdd6cfbed93d7d1461f8fe181d2a1729b172de6042da9ff3591fb82aa58",
+    "results/census_policy_ranges.csv": "48e7e555bcc6cb6b63f66993a6ea3c1b6e7669aa0ad58f7942cb61bc2fc04421",
+    "results/recorded_results.csv": "aa02d8890645326b7738e8dc3247cc2ea90fc9e1a4bc1f99a71c9582eb6c0256",
+    "results/simulation_results.csv": "08407f95aa2faf09dae1668b9fa9ecd9372d4879bbcef90e8e1c2a128764dd27"
+  },
+  "registered_before_any_case_output": true
+}

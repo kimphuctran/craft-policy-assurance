@@ -1,0 +1,248 @@
+{
+  "row": {
+    "index": 42,
+    "n": 160,
+    "m": 8,
+    "c": 10,
+    "regime": "heterogeneous",
+    "seed": 91431,
+    "case_id": "heterogeneous_m8_c10_s91431",
+    "n_verified": 85,
+    "n_hidden": 75,
+    "policy_dimension": 6,
+    "source_mass": 0.35,
+    "setup_seconds": 0.006615956999667105,
+    "refinement_seconds": 0.3178855530004512,
+    "lipschitz_comparison_seconds": 5.982000038784463e-05,
+    "replacement_seconds": 0.07731471500119369,
+    "certification_seconds": 0.40211523700054386,
+    "validation_seconds": 0.004004981999969459,
+    "splits": 0,
+    "status": "gap_tolerance",
+    "point_queries": 8,
+    "curvature_lower": -0.0262505535804499,
+    "lipschitz_lower": -0.3309709355027156,
+    "L_upper": -0.02625055307562476,
+    "curvature_gap": 5.048251400241455e-10,
+    "lipschitz_gap": 0.3047203824270909,
+    "curvature_minus_lipschitz_lower": 0.3047203819222657,
+    "lipschitz_constant": 0.2348239551108277,
+    "local_search_performed": true,
+    "local_best_upper": -0.026001697666994603,
+    "local_seconds": 0.44475916100054746,
+    "local_lp_calls": 27,
+    "replacement_upper": 0.010303818928472928,
+    "replacement_solver_status": "Solved",
+    "cached_support_matrix_bytes": 225408,
+    "support_calls": 22,
+    "support_fallback_calls": 0,
+    "baseline_current_rss_bytes": 65392640,
+    "baseline_peak_rss_bytes": 65241088,
+    "refinement_peak_rss_bytes": 71925760,
+    "certification_peak_rss_bytes": 74379264,
+    "certification_peak_above_baseline_bytes": 8986624,
+    "local_phase_peak_rss_bytes": 74379264,
+    "process_peak_rss_bytes": 74379264,
+    "validation_status": "passed_observed_checks",
+    "failure_flags": "",
+    "audit_event_covered": true,
+    "census_minimum": -0.005555983672857916,
+    "census_minimum_lower": -0.005555983685470317,
+    "census_minimum_gap": 1.2612401574518817e-11,
+    "baseline_risk": 0.4498009688315173,
+    "replacement_truth_contrast": -0.00542640548180906,
+    "maximum_point_truth_excess": 0.0,
+    "necessity_lower_truth_excess": -0.020694569907591984,
+    "replacement_upper_truth_excess": -0.01573022441028199,
+    "observed_truth_checks_passed": true,
+    "conditional_truth_check_passed": true,
+    "history_monotone": true,
+    "brackets_ordered": true,
+    "policies_feasible": true,
+    "worker_seconds": 0.8545390250001219
+  },
+  "refinement": {
+    "splits": 0,
+    "active_cells": 1,
+    "point_queries": 8,
+    "curvature_lower": -0.0262505535804499,
+    "lipschitz_lower": -0.3309709355027156,
+    "upper": -0.02625055307562476,
+    "curvature_gap": 5.048251400241455e-10,
+    "lipschitz_gap": 0.3047203824270909,
+    "status": "gap_tolerance",
+    "candidate_policy": [
+      0.0,
+      0.19676129777155688,
+      0.0,
+      0.0,
+      0.8032387022284431,
+      0.0,
+      0.0
+    ],
+    "seconds": 0.3178855530004512,
+    "lipschitz_comparison_seconds": 5.982000038784463e-05,
+    "lipschitz_constant": 0.2348239551108277,
+    "gradient_coordinate_bounds": [
+      0.08690057932585842,
+      0.0931099794724719,
+      0.10094195705652644,
+      0.06672706454210826,
+      0.08077444234227385,
+      0.08911757680984832,
+      0.09905997203905012
+    ],
+    "history": [
+      {
+        "splits": 0,
+        "active_cells": 1,
+        "point_queries": 8,
+        "curvature_lower": -0.0262505535804499,
+        "lipschitz_lower": -0.3309709355027156,
+        "upper": -0.02625055307562476,
+        "curvature_gap": 5.048251400241455e-10,
+        "lipschitz_gap": 0.3047203824270909
+      }
+    ],
+    "invalid_evidence": false
+  },
+  "replacement": {
+    "policy": [
+      0.6259828079578207,
+      1.4978366873077912e-10,
+      6.713249847232199e-11,
+      8.574317195937537e-10,
+      0.3740171900198598,
+      1.0413529009406224e-11,
+      9.37558047148452e-10
+    ],
+    "lower": -0.019967401083391224,
+    "upper": 0.010303818928472928,
+    "certified_nonincrease": false,
+    "optimizer_status": "Solved",
+    "optimizer_objective": 0.010303818931537216,
+    "optimizer_primal_residual": 3.0276294786841443e-12,
+    "seconds": 0.07731471500119369
+  },
+  "local_search": {
+    "runs": [
+      {
+        "start": 0,
+        "success": true,
+        "status": "Optimization terminated successfully",
+        "iterations": 18,
+        "raw_objective": -0.026001698151304632,
+        "policy": [
+          1.7026706609309496e-16,
+          5.075683364408762e-16,
+          5.113881567683515e-16,
+          0.0,
+          0.999999999999998,
+          8.127598503600442e-16,
+          0.0
+        ],
+        "checked_minimum_upper": -0.026001697666994603,
+        "feasible_reference_bracket": true,
+        "policy_feasible": true
+      },
+      {
+        "start": 1,
+        "success": true,
+        "status": "Optimization terminated successfully",
+        "iterations": 1,
+        "raw_objective": -0.018199295008787822,
+        "policy": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "checked_minimum_upper": -0.018199294624271254,
+        "feasible_reference_bracket": true,
+        "policy_feasible": true
+      },
+      {
+        "start": 2,
+        "success": true,
+        "status": "Optimization terminated successfully",
+        "iterations": 8,
+        "raw_objective": -0.026001698151304667,
+        "policy": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999996,
+          0.0,
+          4.865740230808673e-16
+        ],
+        "checked_minimum_upper": -0.026001697666994603,
+        "feasible_reference_bracket": true,
+        "policy_feasible": true
+      }
+    ],
+    "best_checked_upper": -0.026001697666994603,
+    "best_policy": [
+      1.7026706609309496e-16,
+      5.075683364408762e-16,
+      5.113881567683515e-16,
+      0.0,
+      0.999999999999998,
+      8.127598503600442e-16,
+      0.0
+    ],
+    "lp_calls": 27,
+    "seconds": 0.44475916100054746,
+    "interpretation": "Heuristic candidate search and valid pointwise upper brackets only"
+  },
+  "generator": {
+    "removed_prediction_mean_distance_from_survivor_centre": 0.23130032046420013,
+    "predictions_sha256": "ad1b9179a8dd82b521fbd41d68da1a4cf1593f067d872c58423d33655c9c6b1c",
+    "labels_sha256": "144b50c3756b11bce0d4e0c309a89adb84450aeb42385f56b6c96e820b4b50b9",
+    "mask_sha256": "e8c93efeb2b87fba6c5547f8d65fe38a688ec096009c067069882001cd7c770f"
+  },
+  "support_statistics": {
+    "support_calls": 22,
+    "fallback_calls": 0,
+    "total_support_seconds": 0.36820749699836597,
+    "build_seconds": 0.0012483369991969084,
+    "sparse_matrix_bytes": 225408,
+    "max_validated_gap": 5.64247662482309e-10,
+    "validated_brackets": 22,
+    "max_primal_residual": 4.440892098500626e-16
+  },
+  "source_sha256": "0f3e3fe970e230a7e88a86aa304927ebfecb9490149a626af98ca2d3da7f3d42",
+  "core_sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "clarabel": "0.11.1",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "min_robust_lower": 2.365070054935347e-07,
+  "max_L_upper": -2.5599175072064007e-05,
+  "max_V_gap": 1.658219849626219e-08,
+  "unresolved_cases": 415,
+  "reference_valid": 415,
+  "model_systems": [
+    {
+      "dataset": "iranian_churn",
+      "seed": 27101,
+      "mode": "heterogeneous_grouped",
+      "train": 1579,
+      "validation": 626,
+      "evaluation": 945,
+      "brier": 0.09407891797796614,
+      "accuracy": 0.8751322751322751,
+      "auc": 0.8778371724393782,
+      "warning_count": 0
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27102,
+      "mode": "heterogeneous_grouped",
+      "train": 1571,
+      "validation": 636,
+      "evaluation": 943,
+      "brier": 0.08700289816430136,
+      "accuracy": 0.8716861081654295,
+      "auc": 0.9236305666798438,
+      "warning_count": 1
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27103,
+      "mode": "heterogeneous_grouped",
+      "train": 1569,
+      "validation": 628,
+      "evaluation": 953,
+      "brier": 0.0868240760464663,
+      "accuracy": 0.8971668415529905,
+      "auc": 0.9000571895424838,
+      "warning_count": 0
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27104,
+      "mode": "heterogeneous_grouped",
+      "train": 1575,
+      "validation": 626,
+      "evaluation": 949,
+      "brier": 0.09084507038462238,
+      "accuracy": 0.8830347734457323,
+      "auc": 0.9039154176832811,
+      "warning_count": 0
+    },
+    {
+      "dataset": "iranian_churn",
+      "seed": 27105,
+      "mode": "heterogeneous_grouped",
+      "train": 1583,
+      "validation": 628,
+      "evaluation": 939,
+      "brier": 0.08126163459635938,
+      "accuracy": 0.8977635782747604,
+      "auc": 0.9064492313037436,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27101,
+      "mode": "heterogeneous_grouped",
+      "train": 6165,
+      "validation": 2466,
+      "evaluation": 3699,
+      "brier": 0.12069452644040692,
+      "accuracy": 0.8450932684509327,
+      "auc": 0.7400940599531711,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27101,
+      "mode": "heterogeneous_month_blocked",
+      "train": 6608,
+      "validation": 997,
+      "evaluation": 4725,
+      "brier": 0.16068057862978388,
+      "accuracy": 0.7934391534391534,
+      "auc": 0.6934283568514447,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27101,
+      "mode": "hgb_month_blocked",
+      "train": 6608,
+      "validation": 997,
+      "evaluation": 4725,
+      "brier": 0.16104427903218085,
+      "accuracy": 0.7934391534391534,
+      "auc": 0.6858768895749249,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27102,
+      "mode": "heterogeneous_grouped",
+      "train": 6165,
+      "validation": 2466,
+      "evaluation": 3699,
+      "brier": 0.12052272131656802,
+      "accuracy": 0.8453636117869695,
+      "auc": 0.7331962089717127,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27103,
+      "mode": "heterogeneous_grouped",
+      "train": 6165,
+      "validation": 2466,
+      "evaluation": 3699,
+      "brier": 0.11957044893586569,
+      "accuracy": 0.8450932684509327,
+      "auc": 0.7574226858225612,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27104,
+      "mode": "heterogeneous_grouped",
+      "train": 6165,
+      "validation": 2466,
+      "evaluation": 3699,
+      "brier": 0.12000991404139146,
+      "accuracy": 0.8450932684509327,
+      "auc": 0.7528084555699592,
+      "warning_count": 0
+    },
+    {
+      "dataset": "online_shoppers",
+      "seed": 27105,
+      "mode": "heterogeneous_grouped",
+      "train": 6165,
+      "validation": 2466,
+      "evaluation": 3699,
+      "brier": 0.12046245271468396,
+      "accuracy": 0.8450932684509327,
+      "auc": 0.7406841678027779,
+      "warning_count": 0
+    }
+  ],
+  "worked_record": {
+    "decision": "replacement within declared tolerance",
+    "source": "account_context",
+    "dataset": "Iranian Churn",
+    "partition": 27101,
+    "cohort_size": 945,
+    "verified_outcomes": 759,
+    "mask_seed": 1291010,
+    "loss": "half-vector-Brier",
+    "tolerance": 0.0,
+    "audit_alpha": 0.05,
+    "inference_scope": "declared recorded cohort and frozen mixture; no guarantee on a new cohort",
+    "policy_family": "all redistributions of removed mass; original survivor weights retained",
+    "incumbent_weights": {
+      "usage_activity": 0.5148065706199758,
+      "service_issues": 0.3984104174054113,
+      "account_context": 0.086783011974613
+    },
+    "executable_weights": {
+      "usage_activity": 0.6015895825945888,
+      "service_issues": 0.3984104174054113,
+      "account_context": 0.0
+    },
+    "redistribution": {
+      "usage_activity": 1.0,
+      "service_issues": 0.0
+    },
+    "uniform_rule_interval": [
+      5.281160800226872e-05,
+      0.0009654144514065284
+    ],
+    "proportional_rule_interval": [
+      -6.217010761747202e-05,
+      0.0008275555832800525
+    ],
+    "replacement_interval": [
+      -0.0008273749314607959,
+      -2.0906293712272934e-05
+    ],
+    "necessity_lower": -0.0008273749414822648,
+    "necessity_upper": -0.0008273748070678623,
+    "rounding_note": "Unrounded numbers determine decisions; displayed numbers are descriptive.",
+    "record_sha256": "bc0071fe2cd7572a23246f63e3c4bf9bd5eacd19a0d536292c99753227ee521b"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "cases": 415,
+  "expected_cases": 415,
+  "feasible_reference_certificates": 415,
+  "no_uniform_replacement": 415,
+  "reference_model_ambiguity": 415,
+  "new_replacement_certificates": 0,
+  "max_robust_bracket_gap": 1.6582198524017766e-08,
+  "code_sha256": "ba2a247ffbcfd08c648eca033755360e2942111f03bebdb10e29638e044bbfd5",
+  "core_sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc"
+}

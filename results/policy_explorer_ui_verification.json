@@ -1,0 +1,114 @@
+{
+  "javascript_syntax": "passed",
+  "navigation_cases": 700,
+  "rendered_decisions": {
+    "necessity": 222,
+    "replacement": 63,
+    "unresolved": 415
+  },
+  "default_tolerance": 0,
+  "threshold_grid": [
+    -0.002,
+    -0.001,
+    -0.0005,
+    -0.0001,
+    0,
+    0.0001,
+    0.0005,
+    0.001,
+    0.002,
+    0.005
+  ],
+  "threshold_render_checks": 7000,
+  "threshold_counts": [
+    {
+      "tau": -0.002,
+      "necessity": 488,
+      "replacement": 0,
+      "unresolved": 212,
+      "reference_model_ambiguity": 205
+    },
+    {
+      "tau": -0.001,
+      "necessity": 390,
+      "replacement": 2,
+      "unresolved": 308,
+      "reference_model_ambiguity": 286
+    },
+    {
+      "tau": -0.0005,
+      "necessity": 317,
+      "replacement": 12,
+      "unresolved": 371,
+      "reference_model_ambiguity": 348
+    },
+    {
+      "tau": -0.0001,
+      "necessity": 227,
+      "replacement": 26,
+      "unresolved": 447,
+      "reference_model_ambiguity": 410
+    },
+    {
+      "tau": 0,
+      "necessity": 222,
+      "replacement": 63,
+      "unresolved": 415,
+      "reference_model_ambiguity": 415
+    },
+    {
+      "tau": 0.0001,
+      "necessity": 206,
+      "replacement": 95,
+      "unresolved": 399,
+      "reference_model_ambiguity": 383
+    },
+    {
+      "tau": 0.0005,
+      "necessity": 155,
+      "replacement": 154,
+      "unresolved": 391,
+      "reference_model_ambiguity": 324
+    },
+    {
+      "tau": 0.001,
+      "necessity": 123,
+      "replacement": 211,
+      "unresolved": 366,
+      "reference_model_ambiguity": 292
+    },
+    {
+      "tau": 0.002,
+      "necessity": 93,
+      "replacement": 309,
+      "unresolved": 298,
+      "reference_model_ambiguity": 235
+    },
+    {
+      "tau": 0.005,
+      "necessity": 75,
+      "replacement": 497,
+      "unresolved": 128,
+      "reference_model_ambiguity": 106
+    }
+  ],
+  "strict_margin_boundary_checks": 11,
+  "threshold_monotonicity": "passed for every source audit",
+  "optional_robust_minimum_diagnostics": 415,
+  "zero_threshold_reference_model_ambiguity": 415,
+  "positive_upper_within_positive_tolerance_renderings": 951,
+  "classifier_accesses_certificate_fields_only": "passed with guarded properties",
+  "tolerance_grid_rejection": "passed",
+  "saved_results_unchanged": "passed",
+  "analytic_slider_cases": 7,
+  "selected_json_exports": 3,
+  "separate_saved_zero_and_displayed_verdict_export": "passed",
+  "external_assets": 0,
+  "negative_tolerance_excludes_removal_without_certifying_retention": "passed in rendering and JSON display text",
+  "artifact_sha256": "022eab41abae3a88a0447f41b2b7d357bb8819152e405143ad04503deabd1fc9",
+  "browser_render_preview": {
+    "performed": false,
+    "reason": "Use --browser-preview for local Chromium layout inspection."
+  },
+  "method": "Node vm execution with a minimal DOM surface tests every original selector and every declared threshold; strict margin boundaries, monotonicity, certificate-only classification and exports are checked separately. Optional Chromium preview checks geometry and saves screenshots."
+}

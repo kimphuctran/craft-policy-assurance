@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-27",
+  "status": "supplemental sensitivity protocol specified after primary evaluation and before these runs; not public preregistration",
+  "tasks": [
+    [
+      "iranian_churn",
+      27101,
+      "heterogeneous_grouped"
+    ],
+    [
+      "iranian_churn",
+      27102,
+      "heterogeneous_grouped"
+    ],
+    [
+      "iranian_churn",
+      27103,
+      "heterogeneous_grouped"
+    ],
+    [
+      "iranian_churn",
+      27104,
+      "heterogeneous_grouped"
+    ],
+    [
+      "iranian_churn",
+      27105,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27101,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27102,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27103,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27104,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27105,
+      "heterogeneous_grouped"
+    ],
+    [
+      "online_shoppers",
+      27101,
+      "hgb_month_blocked"
+    ],
+    [
+      "online_shoppers",
+      27101,
+      "heterogeneous_month_blocked"
+    ]
+  ],
+  "groups_and_exclusions": "unchanged primary feature views and exclusions",
+  "heterogeneous_source_assignment": [
+    "LogisticRegression(C=1,max_iter=2000)",
+    "RandomForest(200 trees,depth8,leaf10,max_features=sqrt)",
+    "MLP(32 ReLU units,alpha .001,400 iterations,no early stopping)",
+    "primary HGB if a fourth source exists"
+  ],
+  "preprocessing": "training-only median imputation and standardization; one-hot categories for LR/RF/MLP; original HGB preprocessing",
+  "fusion": "validation-only simplex Brier minimizer mixed with 20 percent uniform, unchanged",
+  "month_roles": {
+    "train": [
+      "Feb",
+      "Mar",
+      "May",
+      "June",
+      "Jul",
+      "Aug"
+    ],
+    "validation": [
+      "Sep",
+      "Oct"
+    ],
+    "evaluation": [
+      "Nov",
+      "Dec"
+    ]
+  },
+  "month_scope": "seasonal month-block sensitivity; no individual dates, no prospective deployment claim",
+  "audit_fractions": [
+    0.5,
+    0.8,
+    0.95
+  ],
+  "masks_per_fraction": 2,
+  "max_splits": 16,
+  "alpha": 0.05,
+  "model_warning_policy": "retain convergence warnings and fixed predictions without rerunning or choosing successful fits",
+  "core_sha256": "522f160d1b5660bd901fe377e68b2325fe3f14d08e884cc8914875dd146c9bfc"
+}

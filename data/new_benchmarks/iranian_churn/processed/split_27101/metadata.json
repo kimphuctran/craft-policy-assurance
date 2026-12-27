@@ -1,0 +1,146 @@
+{
+  "dataset": "iranian_churn",
+  "seed": 27101,
+  "prediction_shape": [
+    3150,
+    3,
+    2
+  ],
+  "class_order": [
+    0,
+    1
+  ],
+  "positive_label": "churn",
+  "role_counts": {
+    "train": 1579,
+    "validation": 626,
+    "evaluation": 945
+  },
+  "role_positive_counts": {
+    "train": 249,
+    "validation": 97,
+    "evaluation": 149
+  },
+  "role_positive_proportions": {
+    "train": 0.15769474350854973,
+    "validation": 0.15495207667731628,
+    "evaluation": 0.15767195767195769
+  },
+  "models": [
+    {
+      "source_index": 0,
+      "name": "usage_activity",
+      "file": "model_0_usage_activity.joblib",
+      "model_seed": 271010,
+      "numeric": [
+        "Seconds of Use",
+        "Frequency of use",
+        "Frequency of SMS",
+        "Distinct Called Numbers"
+      ],
+      "categorical": [],
+      "numeric_imputation_medians": [
+        2905.0,
+        53.0,
+        21.0,
+        21.0
+      ],
+      "training_categories": [],
+      "iterations": 100,
+      "training_count": 1579,
+      "trained_on": "role=0 only"
+    },
+    {
+      "source_index": 1,
+      "name": "service_issues",
+      "file": "model_1_service_issues.joblib",
+      "model_seed": 271011,
+      "numeric": [
+        "Call Failure"
+      ],
+      "categorical": [
+        "Complains"
+      ],
+      "numeric_imputation_medians": [
+        6.0
+      ],
+      "training_categories": [
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "iterations": 100,
+      "training_count": 1579,
+      "trained_on": "role=0 only"
+    },
+    {
+      "source_index": 2,
+      "name": "account_context",
+      "file": "model_2_account_context.joblib",
+      "model_seed": 271012,
+      "numeric": [
+        "Subscription Length",
+        "Charge Amount",
+        "Age"
+      ],
+      "categorical": [
+        "Tariff Plan"
+      ],
+      "numeric_imputation_medians": [
+        35.0,
+        0.0,
+        30.0
+      ],
+      "training_categories": [
+        [
+          "1",
+          "2"
+        ]
+      ],
+      "iterations": 100,
+      "training_count": 1579,
+      "trained_on": "role=0 only"
+    }
+  ],
+  "fusion": {
+    "optimization": "SLSQP with analytic gradient for convex validation Brier objective",
+    "solver_success": true,
+    "solver_message": "Optimization terminated successfully",
+    "solver_iterations": 7,
+    "duality_gap_bound": 1.2872224119941933e-11,
+    "raw_simplex_weights": [
+      0.5601748799416364,
+      0.4146796884234307,
+      0.025145431634932918
+    ],
+    "uniform_fraction": 0.2,
+    "frozen_weights": [
+      0.5148065706199758,
+      0.3984104174054113,
+      0.086783011974613
+    ],
+    "validation_brier_raw": 0.0675614607729895,
+    "validation_brier_frozen": 0.06774619830949495,
+    "validation_brier_uniform": 0.07217989920250742,
+    "validation_brier_sources": [
+      0.07714340006733968,
+      0.08476292446803849,
+      0.11130222343012111
+    ],
+    "loss_convention": "(p_positive-y)^2, equal to one-half of two-class vector Brier loss"
+  },
+  "exact_row_overlap": {
+    "distinct_profiles_in_multiple_roles": 0,
+    "rows_in_profiles_spanning_roles": 0,
+    "evaluation_rows_matching_training_profile": 0
+  },
+  "retained_feature_profile_overlap": {
+    "distinct_profiles_in_multiple_roles": 0,
+    "rows_in_profiles_spanning_roles": 0,
+    "evaluation_rows_matching_training_profile": 0
+  },
+  "elapsed_seconds": 1.0901453060000676,
+  "evaluation_outcomes_used_for_model_or_weight_selection": false,
+  "evaluation_outcomes_used_for_stratification": true
+}
