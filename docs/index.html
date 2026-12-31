@@ -13,6 +13,23 @@
 <link rel="alternate" hreflang="vi" href="https://kimphuctran.github.io/craft-policy-assurance/?lang=vi">
 <link rel="stylesheet" href="assets/style.css">
 <script defer src="assets/content.js"></script><script defer src="assets/app.js"></script>
+<style>
+/* Learning guide follows the page language and preserves the current experiment. */
+.study-guide {display:none}
+html[lang="en"] .study-guide[lang="en"],
+html[lang="fr"] .study-guide[lang="fr"],
+html[lang="nl"] .study-guide[lang="nl"],
+html[lang="vi"] .study-guide[lang="vi"] {display:grid}
+.study-guide {grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 22px;
+  margin:18px 0;padding:15px 19px;border-left:3px solid #09776e;border-radius:4px 10px 10px 4px;
+  background:#e6f3f1;color:#193947;font-size:.925rem;line-height:1.47;overflow-wrap:anywhere}
+.study-guide dt {font-size:.875rem;line-height:1.35;color:#075e58;font-weight:700;margin:0 0 4px}
+.study-guide dd {margin:0}
+@media (max-width:970px){.study-guide {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.study-guide {grid-template-columns:minmax(0,1fr);gap:10px;padding:13px 15px}
+  .study-guide dt,.study-guide dd {display:inline}
+  .study-guide dt {margin-right:.45em}}
+</style>
 </head>
 <body>
 <a data-i18n="skip" href="#main" class="skip">Skip to the main content</a>
@@ -32,6 +49,30 @@
 <div class="actions"><a data-i18n="explore" href="explorer.html" class="button">Open the explorer · English</a><a data-i18n="repository" href="https://github.com/kimphuctran/craft-policy-assurance" class="plain-link">Code and protocols</a></div></div>
 <figure><img src="assets/analytic-policy.png" alt="Quadratic loss contrast over redistribution share, showing an improving interior minimum despite positive uniform and proportional checks." data-i18n-alt="analyticAlt" width="1185" height="718"><figcaption><span data-i18n="analyticCaption" >An exact counterexample: both conventional checks are positive, yet an interior redistribution reduces loss. The policy family matters.</span><span data-i18n="figureLanguage" class="figure-language">Figure labels are in English.</span></figcaption></figure>
 </section>
+<dl class="study-guide" lang="en">
+  <div><dt>Learning objective</dt><dd>Distinguish necessary retention, a certified replacement and an unresolved audit.</dd></div>
+  <div><dt>Purpose</dt><dd>Test how much the conclusion depends on the allowed increase in prediction loss.</dd></div>
+  <div><dt>Try it</dt><dd>Raise τ from 0 to 0.001. How many of the 700 audits now support a replacement?</dd></div>
+  <div><dt>Why it matters</dt><dd>The same evidence can meet a looser requirement. These counts describe the saved audits only.</dd></div>
+</dl>
+<dl class="study-guide" lang="fr">
+  <div><dt>Objectif pédagogique</dt><dd>Distinguer maintien nécessaire, remplacement certifié et audit non concluant.</dd></div>
+  <div><dt>But de l’expérience</dt><dd>Mesurer la sensibilité du verdict à la hausse de perte prédictive admise.</dd></div>
+  <div><dt>À vous de jouer</dt><dd>Passez de τ = 0 à 0,001. Combien des 700 audits permettent désormais de certifier un remplacement ?</dd></div>
+  <div><dt>Enjeu</dt><dd>Les mêmes preuves peuvent satisfaire un critère moins strict. Les décomptes décrivent les audits enregistrés, sans prédire les succès futurs.</dd></div>
+</dl>
+<dl class="study-guide" lang="nl">
+  <div><dt>Leerdoel</dt><dd>Onderscheid noodzakelijk behoud, een aangetoonde vervanging en een onbesliste audit.</dd></div>
+  <div><dt>Doel van de proef</dt><dd>Ga na hoe de toegestane toename van het voorspellingsverlies de conclusie beïnvloedt.</dd></div>
+  <div><dt>Probeer het zelf</dt><dd>Verhoog τ van 0 naar 0,001. Hoeveel van de 700 audits onderbouwen nu een vervanging?</dd></div>
+  <div><dt>Waarom dit telt</dt><dd>Hetzelfde bewijs kan aan een ruimere eis voldoen. De aantallen beschrijven de opgeslagen audits en voorspellen geen toekomstige slaagkans.</dd></div>
+</dl>
+<dl class="study-guide" lang="vi">
+  <div><dt>Mục tiêu học tập</dt><dd>Phân biệt ba kết luận khi kiểm toán nguồn dữ liệu, từ bắt buộc giữ đến có thể thay thế hoặc chưa đủ bằng chứng.</dd></div>
+  <div><dt>Mục đích</dt><dd>Xem kết luận phụ thuộc thế nào vào mức tăng sai số dự báo được phép.</dd></div>
+  <div><dt>Thử nghiệm</dt><dd>Tăng τ từ 0 lên 0,001. Trong 700 lượt kiểm toán, có bao nhiêu lượt xác nhận được một phương án thay thế?</dd></div>
+  <div><dt>Ý nghĩa</dt><dd>Cùng bằng chứng có thể đáp ứng một tiêu chí ít nghiêm ngặt hơn. Số đếm chỉ mô tả các lượt kiểm toán đã lưu.</dd></div>
+</dl>
 <section id="decision" class="section" aria-labelledby="decision-title">
 <div class="section-header"><div><p data-i18n="decisionKicker" class="kicker">01 / Decision scope</p><h2 data-i18n="decisionTitle" id="decision-title">A contribution score and a removal decision ask different questions.</h2></div><p data-i18n="decisionIntro" >Declare the frozen prediction service, the target cohort, the allowed redistribution family and the acceptable change in loss. A shared audit-supported reference region then determines what can be asserted.</p></div>
 <div class="three-columns">

@@ -105,7 +105,7 @@
   "separate_saved_zero_and_displayed_verdict_export": "passed",
   "external_assets": 0,
   "negative_tolerance_excludes_removal_without_certifying_retention": "passed in rendering and JSON display text",
-  "artifact_sha256": "022eab41abae3a88a0447f41b2b7d357bb8819152e405143ad04503deabd1fc9",
+  "artifact_sha256": "bb7d6eb2a92c30cc0891d0eb85d739f2cb30a9b7aa96a64ccf14f82436a91607",
   "browser_render_preview": {
     "performed": false,
     "reason": "Use --browser-preview for local Chromium layout inspection."

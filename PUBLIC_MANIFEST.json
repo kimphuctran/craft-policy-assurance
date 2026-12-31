@@ -615,13 +615,13 @@
     },
     {
       "path": "docs/explorer.html",
-      "bytes": 2931421,
-      "sha256": "9bc104478713d4a93d0df15b0f8a85487232c69681c12e39ca23ff32ab54d79c"
+      "bytes": 2932798,
+      "sha256": "c84817c5b0a4409eb31e58e18f647cd5f5a8a60a7a80d214b012211bb5fbe56e"
     },
     {
       "path": "docs/index.html",
-      "bytes": 17378,
-      "sha256": "dccc8633d3fa7054b1282610fc46bd83d200a8d5826be403e9a2ae2bb7f43cc1"
+      "bytes": 20916,
+      "sha256": "79ad9893b4aa4b2149c51014c9b5f963b67e6e40ca32cbda2b5d010778d33f19"
     },
     {
       "path": "docs/tau-summary.json",
@@ -630,8 +630,8 @@
     },
     {
       "path": "explorer/CRAFT_Policy_Explorer.html",
-      "bytes": 1180216,
-      "sha256": "022eab41abae3a88a0447f41b2b7d357bb8819152e405143ad04503deabd1fc9"
+      "bytes": 1181593,
+      "sha256": "bb7d6eb2a92c30cc0891d0eb85d739f2cb30a9b7aa96a64ccf14f82436a91607"
     },
     {
       "path": "figures/ext_attribution_and_removal.pdf",
@@ -735,8 +735,8 @@
     },
     {
       "path": "research/build_policy_explorer.py",
-      "bytes": 60237,
-      "sha256": "74481d271d33f793203fcb26c6f8fb33e2bf887334d6a40ec8a3b2375dbeea62"
+      "bytes": 61614,
+      "sha256": "36fca5d07a905319d640ff683325d5dea23e1d7710e3d4899347704094326740"
     },
     {
       "path": "research/environment.json",
@@ -11036,12 +11036,12 @@
     {
       "path": "results/policy_explorer_build.json",
       "bytes": 39632,
-      "sha256": "87cd41124fe79ad5d0bce8cd5d26be477155e374bd63070fac8fcd4ea95be88b"
+      "sha256": "165b64edb490dba8564cb49ab9b6108c79674c611bc1aef2d74566549e354e4e"
     },
     {
       "path": "results/policy_explorer_ui_verification.json",
       "bytes": 3055,
-      "sha256": "d8767f33b730c3db73b964a25b9ea467162c8fd54da244192e059783df0be800"
+      "sha256": "902c697f99ad3b2e51da0f00d2a77c6f9c4d0dcacfc135941fe6d4fb6a6776b1"
     },
     {
       "path": "results/recorded_by_dataset.csv",

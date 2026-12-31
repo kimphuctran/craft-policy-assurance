@@ -1,7 +1,7 @@
 {
   "artifact": "explorer/CRAFT_Policy_Explorer.html",
-  "bytes": 1180216,
-  "artifact_sha256": "022eab41abae3a88a0447f41b2b7d357bb8819152e405143ad04503deabd1fc9",
+  "bytes": 1181593,
+  "artifact_sha256": "bb7d6eb2a92c30cc0891d0eb85d739f2cb30a9b7aa96a64ccf14f82436a91607",
   "counts": {
     "datasets": 2,
     "partitions": 10,
