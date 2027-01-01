@@ -102,6 +102,10 @@ A certificate concerns the cohort and policy family in its record. Four of the 3
 
 The reference domain is a convex relaxation of categorical outcome completions. A feasible relaxed witness need not be a realizable hard-label assignment. Floating-point guards and independent small-problem checks support the numerical implementation but are not interval-arithmetic proofs. Eighteen multiclass stress workloads retain nonzero gaps at their split budget; the largest is approximately 0.009113. The source-attribution counterexamples can involve small absolute loss changes. Economic materiality must be supplied through a justified tolerance or utility specification.
 
+## Project history
+
+My research on decision support in 2016–2023 shaped my interest in how much a prediction depends on each source of evidence. In 2026–2027, I prepared and shared the CRAFT code and results explorer so readers can test how redistributing a source’s weight affects the decision to remove it. — Kim Phuc Tran
+
 ## Data, rights and citation
 
 The original datasets are [Online Shoppers Purchasing Intention](https://doi.org/10.24432/C5F88Q) and [Iranian Churn](https://doi.org/10.24432/C5JW3Z), released through the UCI Machine Learning Repository under CC BY 4.0. Their original bytes, provenance and licenses are retained. The [data guide](docs/DATA.md) explains the transformations and exclusions.
